@@ -1,176 +1,148 @@
-PR. Final Project – Data Intelligence Dashboard
+# Sales Data Analysis Dashboard
 
-**Project Title:** Data Intelligence Dashboard – Customer Transaction Analysis  
-**Author:** Raj Dabhade  
-**Tool Used:** Microsoft Excel 2010  
-**Project Type:** Data Analysis & Business Intelligence
+## Project Overview
 
----
+The **Sales Data Analysis Dashboard** is an Excel-based data analysis
+project. It uses sales transaction data to analyze revenue,
+transactions, quantities sold, customers, products, regions, payment
+methods, and customer segments.
 
-## 1. Project Overview
+The workbook contains 250 sales records covering the period from **11
+April 2024 to 11 April 2025**.
 
-The Data Intelligence Dashboard is an Excel-based data analysis project designed to analyze customer transactions, sales performance, product demand, and regional revenue.
+## Project Objectives
 
-The project uses Excel formulas, data analysis techniques, charts, Pivot Tables, and an interactive-style dashboard to convert raw transaction data into meaningful business insights.
+-   Analyze overall sales performance.
+-   Calculate total revenue, transactions, quantity sold, average order
+    value, and total customers.
+-   Compare sales across products and regions.
+-   Analyze customer-wise sales performance.
+-   Review monthly sales trends.
+-   Present key sales metrics in a dashboard.
 
-## 2. Project Objectives
+## Workbook Structure
 
-- Analyze customer purchasing behavior.
-- Identify high-value customers.
-- Find the most frequently purchased products.
-- Calculate total revenue and average order value.
-- Compare sales performance across different regions.
-- Perform What-If scenario analysis.
-- Apply linear regression techniques.
-- Create charts and a management dashboard.
-- Present business insights through a final report.
+The Excel workbook contains five worksheets:
 
-## 3. Dataset Information
+  -----------------------------------------------------------------------
+  Worksheet                           Description
+  ----------------------------------- -----------------------------------
+  `Sales_Data`                        Contains the original sales
+                                      transaction records.
 
-The project uses a customer transaction dataset containing:
+  `Analysis`                          Includes overall metrics and
+                                      product-wise, region-wise,
+                                      customer-segment, and
+                                      payment-method analysis.
 
-- Total Records: 250 Transactions
-- Unique Customers: 50
-- Products: 10
-- Regions: 5
-- Date Range: 11 April 2024 – 11 April 2025
-- Total Data Columns: 21
+  `Customer-wise Analysis`            Summarizes transactions, quantity,
+                                      and sales for each customer.
 
-### Main Dataset Fields
+  `Monthly sales Analysis`            Summarizes sales, transactions, and
+                                      quantity month by month.
 
-- Transaction_ID
-- Date
-- Customer_ID
-- Customer_Name
-- Product_ID
-- Product_Name
-- Category
-- Quantity
-- Unit_Price
-- Payment_Method
-- Region
-- Customer_Segment
-- Customer_Since
-- Total_Amount
+  `DashBoard`                         Displays key sales performance
+                                      metrics.
+  -----------------------------------------------------------------------
 
-Additional calculated fields are also included for date analysis, customer tenure, abbreviations, timestamps, and data validation.
+## Dataset Information
 
-## 4. Workbook Structure
+The `Sales_Data` worksheet contains **250 transaction records** and the
+following columns:
 
-The project contains 9 worksheets:
+-   `Transaction_ID`
+-   `Date`
+-   `Customer_ID`
+-   `Customer_Name`
+-   `Product_ID`
+-   `Product_Name`
+-   `Category`
+-   `Quantity`
+-   `Unit_Price`
+-   `Payment_Method`
+-   `Region`
+-   `Customer_Segment`
+-   `Customer_Since`
+-   `Total_Amount`
 
-| Sheet Name | Description |
-|---|---|
-| Raw_data | Original customer transaction dataset |
-| Customer_analysis | Customer spending, transaction counts and top customers |
-| Analysis | Overall sales and transaction summary |
-| Product_Analysis | Product and category performance |
-| Regional_Analysis | Region-wise sales and revenue analysis |
-| What-If & Regression | Scenario analysis and linear regression |
-| Visualizations | Pivot Tables and graphical analysis |
-| Dashboard | KPI indicators and sales dashboard |
-| Final Report | Business insights and project conclusions |
+## Analysis Performed
 
-## 5. Excel Functions and Techniques Used
+### 1. Overall Sales Analysis
 
-### Date and Time Functions
-- TODAY()
-- NOW()
-- DATEDIF()
-- EOMONTH()
-- YEAR()
-- MONTH()
-- TEXT()
+-   Total Revenue
+-   Total Transactions
+-   Total Quantity Sold
+-   Average Order Value
+-   Total Customers
 
-### Logical and Statistical Functions
-- IF()
-- IFERROR()
-- AVERAGE()
-- CORREL()
-- SLOPE()
-- INTERCEPT()
-- RSQ()
+### 2. Product-wise Analysis
 
-### Lookup and Text Functions
-- INDEX()
-- MATCH()
-- LEFT()
-- MID()
-- FIND()
-- UPPER()
+-   Total quantity sold by product
+-   Total sales by product
+-   Number of transactions by product
 
-### Data Analysis Functions
-- SUM()
-- SUMIF()
-- SUMIFS()
-- COUNTIF()
-- COUNTIFS()
-- COUNTA()
-- SUMPRODUCT()
-- LARGE()
+### 3. Region-wise Analysis
 
-## 6. Data Analysis Techniques
+-   Total sales by region
+-   Total quantity by region
+-   Number of transactions by region
 
-The following techniques are implemented:
+### 4. Customer Segment Analysis
 
-- Customer Value Analysis
-- Top 10 Customer Identification
-- Product Performance Analysis
-- Regional Sales Analysis
-- Revenue and Average Order Value Calculation
-- What-If Scenario Analysis
-- Linear Regression Analysis
-- Conditional Formatting
-- Pivot Table Analysis
-- Pivot Charts and KPI Indicators
+-   Sales by customer segment
+-   Customer count by segment
+-   Transactions by segment
 
-## 7. Dashboard and Visualizations
+### 5. Payment Method Analysis
 
-The project includes a Dashboard with four key performance indicators:
+-   Sales by payment method
+-   Transaction count by payment method
+-   Quantity sold by payment method
 
-1. Total Revenue
-2. Total Transactions
-3. Units Sold
-4. Average Order Value
+### 6. Customer-wise Analysis
 
-The Visualizations worksheet includes four charts and Pivot Table-based analysis to present sales trends, product performance, and category comparisons.
+-   Customer ID and customer name
+-   Total transactions
+-   Total quantity purchased
+-   Total sales
 
-## 8. Key Business Insights
+### 7. Monthly Sales Analysis
 
-Based on the project dataset:
+-   Monthly total sales
+-   Monthly transaction count
+-   Monthly quantity sold
 
-- Total Recorded Revenue: $229,192.47
-- Average Transaction Value: $916.77
-- Highest-Value Customer: Mark Carter
-- Top Revenue-Generating Product: Laptop
-- Most Frequently Purchased Product: Bookshelf
-- Total Regions Analyzed: 5
+## Dashboard
 
-These findings help understand customer behavior and overall business performance.
+The `DashBoard` worksheet presents key performance indicators:
 
-## 9. Tools and Technologies
+-   Total Sales
+-   Total Transactions
+-   Total Quantity
+-   Total Customers
 
-- Microsoft Excel 2010
-- Excel Formulas and Functions
-- Pivot Tables
-- Pivot Charts
-- Conditional Formatting
-- Data Analysis ToolPak
-- What-If Analysis
-- Linear Regression
+## Tools & Technologies
 
-## 10. Conclusion
+-   Microsoft Excel
+-   Excel Formulas
+-   Data Analysis
+-   Data Visualization / Dashboard
 
-The Data Intelligence Dashboard successfully demonstrates the use of Microsoft Excel for customer transaction analysis and business reporting.
+## How to Use
 
-It transforms raw transaction records into useful information through formulas, statistical analysis, Pivot Tables, charts, and dashboard reporting.
+1.  Download the Excel workbook.
+2.  Open `final-Project.Excel.xlsx` in Microsoft Excel.
+3.  Go to the `Sales_Data` worksheet to view the transaction data.
+4.  Open the analysis worksheets to explore the sales summaries.
+5.  Open the `DashBoard` worksheet to view the key performance
+    indicators.
 
-This project improves practical knowledge of Excel, data analysis, business intelligence, and data visualization.
+For formula-based results, open the workbook in Microsoft Excel and
+allow formulas to calculate.
 
----
+## Project Summary
 
-**Project Developed By:** Raj Dabhade  
-**Project Name:** Data Intelligence Dashboard  
-**Software:** Microsoft Excel 2010
-inal-Project
-no
+This project demonstrates how Excel can be used to organize sales data,
+perform business analysis, summarize customer and product performance,
+review monthly trends, and present important sales metrics in a
+dashboard.
